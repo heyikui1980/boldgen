@@ -136,7 +136,22 @@ tight or when you just need a quick stand-in.
 ## Installation
 
 ```bash
-pipx install "git+https://github.com/heyikui1980/boldgen"   # from source
+pipx install boldgen
+```
+
+Or `pip install boldgen` into the current environment.
+
+No required dependencies — pure Python 3.9+ standard library. To pull in
+`fonttools` for cross-validation:
+
+```bash
+pipx install "boldgen[ft]"
+```
+
+You can also install straight from the source tree:
+
+```bash
+pipx install "git+https://github.com/heyikui1980/boldgen"   # from GitHub
 ```
 
 Or clone and install locally:
@@ -147,15 +162,10 @@ cd boldgen
 pipx install .
 ```
 
-No required dependencies — pure Python 3.9+ standard library. To pull in
-`fonttools` for cross-validation:
-
-```bash
-pipx install "boldgen[ft] @ git+https://github.com/heyikui1980/boldgen"
-```
-
-> **Not on PyPI yet.** Once it is published, `pipx install boldgen` will work;
-> until then use the source install above.
+> **Chinese mirrors can lag.** A freshly published package may take a few hours
+> to appear on mirrors such as Aliyun, Tsinghua or USTC. If the install fails
+> with "No matching distribution found", add
+> `--index-url https://pypi.org/simple` or install from source.
 
 Zero required dependencies — pure Python 3.9+ standard library.
 

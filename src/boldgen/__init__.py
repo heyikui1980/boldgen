@@ -22,6 +22,6 @@ Regular 一个字重。当文档要求加粗时，应用必须自己做"合成�
 
 from __future__ import annotations
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = ["__version__"]

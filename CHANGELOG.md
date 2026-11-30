@@ -4,9 +4,26 @@
 
 ## [未发布]
 
+## [0.1.1] — 2026-11-30
+
+文档修正。
+
+- README 的安装段改成 `pipx install boldgen`——0.1.0 的 README 里还写着
+  「PyPI 版本尚未发布」，而那个版本正是从 PyPI 装的，PyPI 项目页会照着
+  渲染这段话，属于误导。顺带加了「国内镜像滞后」的提示。
+- `docs/publishing.zh.md` 更正：pending publisher 在第一次成功上传时就会
+  **把项目建出来**，不需要先手动上传一个「垫场」版本，也不需要 API token。
+
 ## [0.1.0] — 2026-11-24
 
 首个版本。
+
+### 发布
+
+- 已发布到 PyPI：<https://pypi.org/project/boldgen/>（MIT）。
+  装法：`pipx install boldgen`。
+- 用 **trusted publishing**（PyPI 侧 OIDC），不需要 API token。
+  PyPI 侧的 pending publisher 会在**第一次上传时把项目建出来**。
 
 ### 修复
 
@@ -107,7 +124,8 @@
 - 被缩放的复合分量，其笔画粗细会随缩放变化。
 - 坐标量化到整数字体单位（upem 256 时即 1/256 em）。
 
-[未发布]: https://github.com/heyikui1980/boldgen/compare/v0.1.0...HEAD
+[未发布]: https://github.com/heyikui1980/boldgen/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/heyikui1980/boldgen/releases/tag/v0.1.1
 [0.1.0]: https://github.com/heyikui1980/boldgen/releases/tag/v0.1.0
 
 > 0.1.0 的完整发布说明另存于

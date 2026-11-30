@@ -123,7 +123,21 @@ WPS 的 bug 就绕过去了——而且不止 WPS，别的应用也一并受益�
 ## 安装
 
 ```bash
-pipx install "git+https://github.com/heyikui1980/boldgen"   # 从源码
+pipx install boldgen
+```
+
+或者 `pip install boldgen` 装进当前环境。
+
+零必需依赖，纯 Python 3.9+ 标准库实现。想额外装 `fonttools` 做交叉验证：
+
+```bash
+pipx install "boldgen[ft]"
+```
+
+也可以直接从源码装：
+
+```bash
+pipx install "git+https://github.com/heyikui1980/boldgen"   # 从 GitHub
 ```
 
 或者克隆下来本地装：
@@ -134,14 +148,9 @@ cd boldgen
 pipx install .
 ```
 
-零必需依赖，纯 Python 3.9+ 标准库实现。想额外装 `fonttools` 做交叉验证：
-
-```bash
-pipx install "boldgen[ft] @ git+https://github.com/heyikui1980/boldgen"
-```
-
-> **PyPI 版本尚未发布。** 上线后就能直接 `pipx install boldgen`；
-> 在此之前请用上面的源码安装方式。
+> **国内镜像可能滞后。** 刚发布的新包，部分国内镜像（阿里云、清华、中科大等）
+> 要过几小时才同步上。装不上时加 `--index-url https://pypi.org/simple`，
+> 或者直接用上面的源码安装方式。
 
 > **CFF/OTF 轮廓**（`.otf`）目前**不支持**——内置引擎只处理 TrueType（`glyf`）轮廓。
 > 遇到这类字体会明确报错，不会静默产出坏文件。
